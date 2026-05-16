@@ -1,0 +1,1 @@
+Self-maintaining diagnostics module (see local artifacts for full)

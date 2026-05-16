@@ -1,0 +1,1 @@
+Documentation on Swarm Intelligence, Entangled Knowledge, and new mechanisms
