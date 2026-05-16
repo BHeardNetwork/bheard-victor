@@ -1,0 +1,8 @@
+textual>=0.80
+rich>=13.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+numpy>=1.26
+pydub>=0.25.1
+librosa>=0.10.0
+aiortc>=1.9.0
